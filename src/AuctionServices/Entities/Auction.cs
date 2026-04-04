@@ -12,6 +12,6 @@
         public DateTime UpdatedAt { get; set; }
         public DateTime AuctionEndDate { get; set; }
         public AuctionStatus AuctionStatuses { get; set; }
-        public Property Property{ get; set; }
+        public required Property Property{ get; set; }
     }
 }
